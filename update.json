@@ -1,10 +1,10 @@
 {
   "homepage": "https://github.com/CypressFox/Foxtrot/releases",
   "promos": {
-    "1.21.1-latest": "5.0.0",
-    "1.21.1-recommended": "5.0.0",
-    "app-recommended": "5.0.0",
-    "app-nightly": "5.0.0"
+    "1.21.1-latest": "5.0.1",
+    "1.21.1-recommended": "5.0.1",
+    "app-recommended": "5.0.1",
+    "app-nightly": "5.0.1"
   },
   "app": {
     "5.0.0": "FoxTrot 5.0.0: Season 2 - The Encore Tour is here! Fresh scoreboards and career score for the new season (your Season 1 career score stays on your profile as a badge), separate 4K and 5K careers, Ranked with pp, the Encore Tour pass, nine new mods with their own stages (and a new one every fortnight), and a quick tour of everything new the first time you start. Older builds can't go online any more, so update now.",
