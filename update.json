@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.2"
+    "app-nightly": "5.2.0-nightly.3"
   },
   "app": {
+    "5.2.0-nightly.3": "FoxTrot 5.2.0 nightly 3 (test build): fixes Clone Hero songs from a pack (Guitar Hero, Ado...) staying GET on the ARCHIPELAGO screen after you installed them. Plus nightly 2's Archipelago goal choice (Golden Records or Pack Clear) and Minimum Accuracy. Keep foxtrot.apworld 1.1.0.",
     "5.2.0-nightly.2": "FoxTrot 5.2.0 nightly 2 (test build): pick your Archipelago goal - Golden Records, or Pack Clear (clear every song of one pack). New Minimum Accuracy option, so a clear under it doesn't count. Update foxtrot.apworld too (on the release page): it now works on Archipelago 0.6.8.",
     "5.1.0": "FoxTrot 5.1.0: The Long Road - a campaign! Ten towns and 60 songs (4K, 5K and both), three stars a song, showdowns, encores, and road-only rewards (Tickets, titles, two banners and two frames). Campaign songs download free. Plus a big quality-of-life update: a faster start, steadier frames, pause when you click away, hold R to restart, a hit error bar, practice mode, per-song offsets and a RANDOM button.",
     "5.0.0": "FoxTrot 5.0.0: Season 2 - The Encore Tour is here! Fresh scoreboards and career score for the new season (your Season 1 career score stays on your profile as a badge), separate 4K and 5K careers, Ranked with pp, the Encore Tour pass, nine new mods with their own stages (and a new one every fortnight), and a quick tour of everything new the first time you start. Older builds can't go online any more, so update now.",
