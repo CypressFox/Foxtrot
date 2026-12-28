@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.5"
+    "app-nightly": "5.2.0-nightly.9"
   },
   "app": {
+    "5.2.0-nightly.9": "FoxTrot 5.2.0 nightly 9 (test build): a new neon title with a kitsune that sits on it (and plays its favourite songs), a new kitsune logo, swipe transitions between screens, and a candy thermometer multiplier in 5K songs. Archipelago: live star goals while you play, a stars panel on the results, ask for a hint by clicking a locked song, new star goals for 5K songs, Mechanics Required, Goal List (pick one or clear all of your goal songs/packs) and up to 5 song bans per run. Hypno's Lullaby: ratings fixed in the v2 stages, Boyfriend back on Missingno (on the ground), and Missingno's strum glitch and pixel arrows. Mod watermarks now say \"Emulating Psych Engine\". Needs foxtrot.apworld 1.3.0 (on the release page).",
     "5.2.0-nightly.5": "FoxTrot 5.2.0 nightly 5 (test build): Dusttale's health bar and icons show properly (no more black bar and white boxes), and Archipelago's \"Clear the opponent's part\" star comes with the clear on charts that have no opponent part. Plus nightly 4's scrolling and full-size Dusttale notes. Keep foxtrot.apworld 1.1.0.",
     "5.2.0-nightly.4": "FoxTrot 5.2.0 nightly 4 (test build): the ARCHIPELAGO screen scrolls now, and Dusttale's notes are back to full size (they shrank to a dot in the middle). Plus nightly 3's fix for Clone Hero pack songs staying GET, and nightly 2's Archipelago goal choice and Minimum Accuracy. Keep foxtrot.apworld 1.1.0.",
     "5.2.0-nightly.3": "FoxTrot 5.2.0 nightly 3 (test build): fixes Clone Hero songs from a pack (Guitar Hero, Ado...) staying GET on the ARCHIPELAGO screen after you installed them. Plus nightly 2's Archipelago goal choice (Golden Records or Pack Clear) and Minimum Accuracy. Keep foxtrot.apworld 1.1.0.",
