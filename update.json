@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.11"
+    "app-nightly": "5.2.0-nightly.12"
   },
   "app": {
+    "5.2.0-nightly.12": "FoxTrot 5.2.0 nightly 12 (test build): Vs Hex support - FoxTrot now runs V-Slice 0.9 mods, with Hex's own 3D notefield modcharts and stages for Eye2Eye (the eyeball), Detected and Tangerine. Also: a mod's sprite groups go on their own camera, so transition bars no longer cover the stage. Plus nightly 11's replay fix and everything since nightly 9.",
     "5.2.0-nightly.11": "FoxTrot 5.2.0 nightly 11 (test build): replays of songs that skip their own countdown (like Hypno's Lullaby's) no longer show every note missed. Also new since nightly 9: a photosensitivity warning when FoxTrot starts (it loads behind it; you can turn it off in Accessibility), Lane backdrop now works with every mod's own UI, and song tips - a 💡 chip on some songs and packs, with a button to turn on the setting the tip suggests.",
     "5.2.0-nightly.9": "FoxTrot 5.2.0 nightly 9 (test build): a new neon title with a kitsune that sits on it (and plays its favourite songs), a new kitsune logo, swipe transitions between screens, and a candy thermometer multiplier in 5K songs. Archipelago: live star goals while you play, a stars panel on the results, ask for a hint by clicking a locked song, new star goals for 5K songs, Mechanics Required, Goal List (pick one or clear all of your goal songs/packs) and up to 5 song bans per run. Hypno's Lullaby: ratings fixed in the v2 stages, Boyfriend back on Missingno (on the ground), and Missingno's strum glitch and pixel arrows. Mod watermarks now say \"Emulating Psych Engine\". Needs foxtrot.apworld 1.3.0 (on the release page).",
     "5.2.0-nightly.5": "FoxTrot 5.2.0 nightly 5 (test build): Dusttale's health bar and icons show properly (no more black bar and white boxes), and Archipelago's \"Clear the opponent's part\" star comes with the clear on charts that have no opponent part. Plus nightly 4's scrolling and full-size Dusttale notes. Keep foxtrot.apworld 1.1.0.",
