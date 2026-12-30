@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.17"
+    "app-nightly": "5.2.0-nightly.18"
   },
   "app": {
+    "5.2.0-nightly.18": "FoxTrot 5.2.0 nightly 18 (test build): steadier frames on Windows (no more stray long frames that made notes hitch); songs with their own GPU drawing (Vs Hex) no longer lose what they've drawn; and if your graphics card objects to a song's drawing, it's now in the log a bug report sends, so it can be fixed.",
     "5.2.0-nightly.17": "FoxTrot 5.2.0 nightly 17 (test build): Archipelago plays now count for your score, career and pp; your Archipelago on your profile, with Fox Plushies you can throw about (soft, latex and rubber); Applause you can hear; the pause's Quit key can be changed; remove a bad replay of your own; bug reports have categories, and replays can be reported too.",
     "5.2.0-nightly.16": "FoxTrot 5.2.0 nightly 16 (test build): Report a bug - pause and press B (or from the results, or Settings > About) to send what went wrong to the FoxTrot team, with a screenshot, your replay so far and your log. Vs Hex on the Software renderer now plays with FoxTrot's own lanes instead of no notes.",
     "5.2.0-nightly.15": "FoxTrot 5.2.0 nightly 15 (test build): Vs Hex's Eye2Eye - FoxTrot's own receptors no longer fade in over Hex's notefield, so there's just the one set of lanes. Plus nightly 14's fixes (no black screen, one big eye).",
