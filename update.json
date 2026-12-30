@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.15"
+    "app-nightly": "5.2.0-nightly.16"
   },
   "app": {
+    "5.2.0-nightly.16": "FoxTrot 5.2.0 nightly 16 (test build): Report a bug - pause and press B (or from the results, or Settings > About) to send what went wrong to the FoxTrot team, with a screenshot, your replay so far and your log. Vs Hex on the Software renderer now plays with FoxTrot's own lanes instead of no notes.",
     "5.2.0-nightly.15": "FoxTrot 5.2.0 nightly 15 (test build): Vs Hex's Eye2Eye - FoxTrot's own receptors no longer fade in over Hex's notefield, so there's just the one set of lanes. Plus nightly 14's fixes (no black screen, one big eye).",
     "5.2.0-nightly.14": "FoxTrot 5.2.0 nightly 14 (test build): Vs Hex's Eye2Eye fixed up - no more black screen when the song starts, one big eye instead of a grid of small ones, one set of lanes, and Hex no longer thinks your PC is a phone. Saving a song tip on a hub that isn't updated yet now says so.",
     "5.2.0-nightly.12": "FoxTrot 5.2.0 nightly 12 (test build): Vs Hex support - FoxTrot now runs V-Slice 0.9 mods, with Hex's own 3D notefield modcharts and stages for Eye2Eye (the eyeball), Detected and Tangerine. Also: a mod's sprite groups go on their own camera, so transition bars no longer cover the stage. Plus nightly 11's replay fix and everything since nightly 9.",
