@@ -4,9 +4,10 @@
     "1.21.1-latest": "5.0.1",
     "1.21.1-recommended": "5.0.1",
     "app-recommended": "5.1.0",
-    "app-nightly": "5.2.0-nightly.14"
+    "app-nightly": "5.2.0-nightly.15"
   },
   "app": {
+    "5.2.0-nightly.15": "FoxTrot 5.2.0 nightly 15 (test build): Vs Hex's Eye2Eye - FoxTrot's own receptors no longer fade in over Hex's notefield, so there's just the one set of lanes. Plus nightly 14's fixes (no black screen, one big eye).",
     "5.2.0-nightly.14": "FoxTrot 5.2.0 nightly 14 (test build): Vs Hex's Eye2Eye fixed up - no more black screen when the song starts, one big eye instead of a grid of small ones, one set of lanes, and Hex no longer thinks your PC is a phone. Saving a song tip on a hub that isn't updated yet now says so.",
     "5.2.0-nightly.12": "FoxTrot 5.2.0 nightly 12 (test build): Vs Hex support - FoxTrot now runs V-Slice 0.9 mods, with Hex's own 3D notefield modcharts and stages for Eye2Eye (the eyeball), Detected and Tangerine. Also: a mod's sprite groups go on their own camera, so transition bars no longer cover the stage. Plus nightly 11's replay fix and everything since nightly 9.",
     "5.2.0-nightly.11": "FoxTrot 5.2.0 nightly 11 (test build): replays of songs that skip their own countdown (like Hypno's Lullaby's) no longer show every note missed. Also new since nightly 9: a photosensitivity warning when FoxTrot starts (it loads behind it; you can turn it off in Accessibility), Lane backdrop now works with every mod's own UI, and song tips - a 💡 chip on some songs and packs, with a button to turn on the setting the tip suggests.",
